@@ -1,0 +1,31 @@
+<!-- Ejercicio 2  - Mayor de dos números-->
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio 2</title>
+</head>
+<body>
+    <script>
+        // Entorno:
+        let primerNumero;
+        let segundoNumero;
+        let mayor;
+        // Algoritmo:
+        primerNumero = parseInt(prompt("Introduce un primer numero: "));
+        segundoNumero = parseInt(prompt("Introduce un segundo numero: "));
+        if(primerNumero > segundoNumero){
+            mayor = primerNumero;
+        }else if(primerNumero < segundoNumero){
+            mayor = segundoNumero;
+        } else{
+            mayor = "Son iguales";
+        }
+        document.writeln("El primer numero introducido fue: "+primerNumero+"<br>");
+        document.writeln("El segundo numero introducido fue: "+segundoNumero+"<br>");
+        document.writeln("El mayor numero es: "+mayor);
+    </script>
+</body>
+</html>
